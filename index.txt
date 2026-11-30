@@ -1,4 +1,1 @@
-TaskMaster v1
- Feature : Add daily tasks 
- Feature : Dark mode ready 
- 
+TaskMaster ultimate
